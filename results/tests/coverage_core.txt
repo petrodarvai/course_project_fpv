@@ -1,0 +1,24 @@
+Name                                           Stmts   Miss Branch BrPart  Cover   Missing
+------------------------------------------------------------------------------------------
+fpv_coursework/core/config_loader.py              79      0     36      0   100%
+fpv_coursework/core/geometry.py                   51      0     12      0   100%
+fpv_coursework/core/grid_map.py                  145      1     52      1    99%   261
+fpv_coursework/core/lidar.py                      35      0     14      0   100%
+fpv_coursework/core/metrics.py                    55      0     28      0   100%
+fpv_coursework/core/mission_manager.py            64      0     12      0   100%
+fpv_coursework/core/path_follower.py             107      2     30      2    97%   91-92, 144->147
+fpv_coursework/core/path_processing.py            80      0     42      0   100%
+fpv_coursework/core/planning/__init__.py           3      0      0      0   100%
+fpv_coursework/core/planning/factory.py           18      0      4      0   100%
+fpv_coursework/core/planning/graph_search.py     105      0     40      2    99%   32->exit, 34->exit
+fpv_coursework/core/planning/heuristics.py        21      0      0      0   100%
+fpv_coursework/core/planning/neighborhood.py      14      0      4      0   100%
+fpv_coursework/core/route_planner.py             113      2     38      2    97%   125, 148
+fpv_coursework/core/safety_monitor.py             56      0     20      0   100%
+fpv_coursework/core/trajectory.py                 24      0     10      0   100%
+fpv_coursework/core/transform2d.py                18      0      2      0   100%
+fpv_coursework/run_logger.py                      71      0     28      1    99%   80->82
+------------------------------------------------------------------------------------------
+TOTAL                                           1059      5    372      8    99%
+
+2 empty files skipped.

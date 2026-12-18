@@ -1,0 +1,19 @@
+t,source,kind,message
+0.000,planner,config,"Dijkstra (neighbours=8, heuristic=zero, w=0.0) margin=0.9 smoothing=until_converged"
+23.500,planner,goal,"{""goal_id"": 1, ""leg"": 0, ""x"": 3.8000000003046086, ""y"": 2.0}"
+23.500,planner,plan,id=1 leg=1 trigger=new_goal length=4.980 expanded=10732
+26.500,planner,blocked,"at (7.09, 1.40)"
+26.500,planner,plan,id=2 leg=1 trigger=blocked length=4.771 expanded=7297
+28.500,planner,blocked,"at (6.83, 0.75)"
+28.500,planner,plan_failed,trigger=blocked reason=goal_blocked
+29.500,planner,plan,id=3 leg=1 trigger=retry length=3.849 expanded=4936
+38.100,planner,goal,"{""goal_id"": 2, ""leg"": 1, ""x"": 1.4000000003046082, ""y"": 2.7}"
+38.100,planner,plan,id=4 leg=2 trigger=new_goal length=3.643 expanded=4607
+40.500,planner,blocked,"at (3.05, 1.34)"
+40.500,planner,plan,id=5 leg=2 trigger=blocked length=3.299 expanded=3554
+48.305,planner,goal,"{""goal_id"": 3, ""leg"": 2, ""x"": 0.20000000030460896, ""y"": 1.4000000000000001}"
+48.305,planner,plan,id=6 leg=3 trigger=new_goal length=1.698 expanded=1362
+52.801,planner,goal,"{""goal_id"": 4, ""leg"": 3, ""x"": 2.000000000304608, ""y"": 0.20000000000000018}"
+52.801,planner,plan,id=7 leg=4 trigger=new_goal length=2.142 expanded=2146
+58.101,planner,goal,"{""goal_id"": 5, ""leg"": 4, ""x"": 3.8000000003046086, ""y"": 1.1}"
+58.101,planner,plan,id=8 leg=5 trigger=new_goal length=2.034 expanded=2406

@@ -1,0 +1,11 @@
+start,point,x,y,clearance_m
+lab,P1,4.4,9.4,0.5
+lab,P2,2.0,10.1,-0.0
+lab,P3,0.8,8.8,1.1
+lab,P4,2.6,7.6,0.5
+lab,P5,4.4,8.5,1.4
+coursework,P1,3.8,2.0,1.1
+coursework,P2,1.4,2.7,1.26
+coursework,P3,0.2,1.4,1.1
+coursework,P4,2.0,0.2,1.1
+coursework,P5,3.8,1.1,1.4

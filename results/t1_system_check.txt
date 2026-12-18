@@ -1,0 +1,17 @@
+T1 system check 2026-12-18T18:40:04+00:00
+PASS  gazebo_world_maze  world maze is running
+PASS  real_time_factor  0.0080654266766777977
+PASS  topic /ap/v1/status  mode=0
+PASS  topic /odometry  messages received
+PASS  topic /scan  messages received
+PASS  topic /tf  messages received
+PASS  scan_rate (wall clock)  2.737 Hz
+PASS  scan_parameters  range_max=10.0
+PASS  service /ap/v1/prearm_check  available
+PASS  service /ap/v1/mode_switch  available
+PASS  service /ap/v1/arm_motors  available
+PASS  service /ap/v1/experimental/takeoff  available
+PASS  tf odom->base_link  - Translation: [8.400, 1.600, 0.195]
+PASS  start_position  x: 8.400000000304608 y: 1.6 z: 0.1949991404408521 --- 
+PASS  prearm_check  success=True
+RESULT: PASS

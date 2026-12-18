@@ -1,0 +1,65 @@
+# Individual task, variant 7 (appendix D, table 11):
+#   route R07, algorithm D (Dijkstra, 8 neighbours, h = 0),
+#   base safety margin 0.8 m, base speed limit 0.6 m/s,
+#   studied parameter: safety margin (0.7 / 0.8 / 0.9 m).
+# Every value can be overridden from the launch command without code changes.
+
+planner_node:
+  ros__parameters:
+    use_sim_time: true
+    algorithm: "D"                    # A | B | C | D (appendix C)
+    safety_margin: 0.8                # m, base value of the variant
+    smoothing_mode: "until_converged" # none | single | until_converged
+    unknown_cost: 2.0                 # step cost factor of unknown cells
+    occupied_threshold: 50            # OccupancyGrid value treated as occupied
+    escape_radius: 1.0                # m, search for a free cell around the start
+    scan_overlay_range: 4.0           # m, fresh LiDAR hits added to the SLAM map
+    overlay_wall_gap: 0.15            # m, hits this close to known walls are map noise
+    block_check_period: 0.25          # s, how often the active path is checked
+    block_check_hysteresis: 0.15      # m, check uses margin - hysteresis (no false alarms)
+    map_frame: "map"
+    odom_frame: "odom"
+    results_dir: "results/runs"
+    run_id: "manual"
+
+mission_node:
+  ros__parameters:
+    use_sim_time: true
+    routes_file: ""                   # empty -> config/routes.yaml of the package
+    route: "R07"
+    takeoff_altitude: 2.0             # m
+    hover_before_mission: 3.0         # s of hover after the climb
+    max_speed: 0.6                    # m/s, base speed limit of the variant
+    min_speed: 0.1                    # m/s
+    approach_gain: 0.8                # 1/s, v = k * d near a waypoint
+    lookahead: 0.5                    # m
+    turn_angle_deg: 30.0
+    turn_speed: 0.25                  # m/s at a sharp vertex
+    turn_gain: 0.6
+    waypoint_tolerance: 0.20          # m, base value for every variant
+    waypoint_hold: 1.0                # s of zero command at a waypoint
+    altitude_gain: 0.8                # 1/s, vertical speed = k * dz
+    max_vertical_speed: 0.4           # m/s
+    control_rate: 10.0                # Hz, velocity command rate
+    odometry_timeout: 1.0             # s
+    scan_timeout: 1.0                 # s
+    map_timeout: 60.0                 # s, waiting for the first SLAM map
+    prearm_timeout: 180.0             # s, EKF needs time after start
+    takeoff_timeout: 60.0             # s
+    leg_timeout: 150.0                # s per leg
+    mission_timeout: 900.0            # s for the whole mission
+    replan_timeout: 20.0              # s without a valid path -> safe landing
+    stop_distance: 0.5                # m, obstacle ahead -> stop and replan
+    critical_distance: 0.3            # m, any obstacle -> emergency landing
+    sector_half_width_deg: 30.0
+    safety_margin: 0.8                # logged with the results
+    results_dir: "results/runs"
+    run_id: "manual"
+    scenario: "t2_no_obstacle"
+
+obstacle_spawner_node:
+  ros__parameters:
+    use_sim_time: true
+    scenario_file: ""                 # empty -> config/scenarios/<scenario>.yaml
+    scenario: "t2_no_obstacle"
+    world_name: "maze"

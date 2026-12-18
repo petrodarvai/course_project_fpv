@@ -1,0 +1,16 @@
+name: fpv-kp
+
+services:
+  simulation:
+    build:
+      context: ./docker
+      dockerfile: Dockerfile
+    image: fpv-coursework:kp
+    container_name: fpv-kp
+    init: true
+    command: ["bash", "/workspace/coursework/docker/start-sim.sh"]
+    volumes:
+      - ./:/workspace/coursework
+    ports:
+      - "127.0.0.1:6080:6080"   # Gazebo GUI in the browser (noVNC)
+    shm_size: "2gb"

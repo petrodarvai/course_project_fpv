@@ -1,0 +1,140 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0 -- /usr/bin/python3
+rootdir: /workspace/coursework/src/fpv_coursework
+plugins: ament-lint-0.12.15, launch-testing-ros-0.19.14, launch-testing-1.0.15, ament-pep257-0.12.15, ament-flake8-0.12.15, ament-xmllint-0.12.15, ament-copyright-0.12.15, launch-pytest-1.0.15, ament-black-0.2.6, ament-mypy-0.12.15, cov-5.0.0, colcon-core-0.21.3
+collecting ... collected 92 items
+
+test/test_config_loader.py::test_routes_file_contains_table_9 PASSED     [  1%]
+test/test_config_loader.py::test_scenarios_load PASSED                   [  2%]
+test/test_config_loader.py::test_bad_routes_rejected PASSED              [  3%]
+test/test_config_loader.py::test_bad_scenarios_rejected PASSED           [  4%]
+test/test_config_loader.py::test_variant_parameter_limits PASSED         [  5%]
+test/test_config_loader.py::test_read_yaml_requires_mapping PASSED       [  6%]
+test/test_follower_mission_safety.py::test_follower_speed_never_exceeds_limit_and_slows_down PASSED [  7%]
+test/test_follower_mission_safety.py::test_follower_reached_within_tolerance PASSED [  8%]
+test/test_follower_mission_safety.py::test_follower_follows_corner_and_slows_before_turn PASSED [  9%]
+test/test_follower_mission_safety.py::test_follower_corrects_cross_track_error PASSED [ 10%]
+test/test_follower_mission_safety.py::test_follower_without_path_and_validation PASSED [ 11%]
+test/test_follower_mission_safety.py::test_mission_manager_r07_sequence PASSED [ 13%]
+test/test_follower_mission_safety.py::test_mission_manager_requires_four_points PASSED [ 14%]
+test/test_follower_mission_safety.py::test_lidar_helpers PASSED          [ 15%]
+test/test_follower_mission_safety.py::test_safety_obstacle_levels PASSED [ 16%]
+test/test_follower_mission_safety.py::test_safety_staleness_and_timeouts PASSED [ 17%]
+test/test_follower_mission_safety.py::test_safety_config_validation PASSED [ 18%]
+test/test_follower_mission_safety.py::test_metrics_summary PASSED        [ 19%]
+test/test_follower_mission_safety.py::test_metrics_empty_summary PASSED  [ 20%]
+test/test_geometry.py::test_absolute_target_subtracts_offsets PASSED     [ 21%]
+test/test_geometry.py::test_route_r07_from_origin PASSED                 [ 22%]
+test/test_geometry.py::test_waypoint_error_formula_8 PASSED              [ 23%]
+test/test_geometry.py::test_point_arithmetic PASSED                      [ 25%]
+test/test_geometry.py::test_path_length_and_turns PASSED                 [ 26%]
+test/test_geometry.py::test_heading_change PASSED                        [ 27%]
+test/test_geometry.py::test_closest_point_on_segment_clamps PASSED       [ 28%]
+test/test_geometry.py::test_angles PASSED                                [ 29%]
+test/test_grid_map.py::test_world_to_cell_uses_floor_formulas_5_6 PASSED [ 30%]
+test/test_grid_map.py::test_cell_to_world_is_cell_centre_and_round_trips PASSED [ 31%]
+test/test_grid_map.py::test_invalid_maps_are_rejected PASSED             [ 32%]
+test/test_grid_map.py::test_classification_and_bounds PASSED             [ 33%]
+test/test_grid_map.py::test_with_points_occupied_overlays_and_ignores_outside PASSED [ 34%]
+test/test_grid_map.py::test_distance_to_nearest_occupied PASSED          [ 35%]
+test/test_grid_map.py::test_dilate_disk_shape PASSED                     [ 36%]
+test/test_grid_map.py::test_dilate_large_radius_on_small_map PASSED      [ 38%]
+test/test_grid_map.py::test_cost_grid_inflation_keeps_margin PASSED      [ 39%]
+test/test_grid_map.py::test_cost_grid_factors_and_validation PASSED      [ 40%]
+test/test_grid_map.py::test_overlay_inflation_matches_full_inflation PASSED [ 41%]
+test/test_grid_map.py::test_overlay_ignores_hits_next_to_known_walls PASSED [ 42%]
+test/test_grid_map.py::test_transform2d_round_trip PASSED                [ 43%]
+test/test_grid_map.py::test_nearest_traversable PASSED                   [ 44%]
+test/test_path_processing.py::test_count_transitions PASSED              [ 45%]
+test/test_path_processing.py::test_cells_to_points_keeps_exact_ends PASSED [ 46%]
+test/test_path_processing.py::test_remove_collinear PASSED               [ 47%]
+test/test_path_processing.py::test_line_of_sight_detects_obstacle PASSED [ 48%]
+test/test_path_processing.py::test_line_of_sight_is_strict_inside_inflated_zone PASSED [ 50%]
+test/test_path_processing.py::test_segment_hits_occupied_ignores_margin PASSED [ 51%]
+test/test_path_processing.py::test_smoothing_modes_on_open_grid PASSED   [ 52%]
+test/test_path_processing.py::test_smoothing_respects_obstacles_and_converges PASSED [ 53%]
+test/test_planners.py::test_heuristics_values PASSED                     [ 54%]
+test/test_planners.py::test_neighbourhoods PASSED                        [ 55%]
+test/test_planners.py::test_algorithm_table_matches_appendix_c PASSED    [ 56%]
+test/test_planners.py::test_dijkstra_diagonal_cost_is_sqrt2 PASSED       [ 57%]
+test/test_planners.py::test_four_connected_uses_only_orthogonal_steps PASSED [ 58%]
+test/test_planners.py::test_all_algorithms_find_optimal_or_bounded_cost PASSED [ 59%]
+test/test_planners.py::test_heuristic_reduces_expansions PASSED          [ 60%]
+test/test_planners.py::test_no_corner_cutting PASSED                     [ 61%]
+test/test_planners.py::test_unknown_cells_are_more_expensive PASSED      [ 63%]
+test/test_planners.py::test_failure_reasons PASSED                       [ 64%]
+test/test_planners.py::test_start_equals_goal PASSED                     [ 65%]
+test/test_ros_layer.py::test_grid_from_msg_keeps_row_major_layout PASSED [ 66%]
+test/test_ros_layer.py::test_scan_and_odometry_conversions PASSED        [ 67%]
+test/test_ros_layer.py::test_transform_path_and_json_conversions PASSED  [ 68%]
+test/test_ros_layer.py::test_obstacle_sdf_and_spawn_command PASSED       [ 69%]
+test/test_ros_layer.py::test_remove_command_and_manual_obstacle_names PASSED [ 70%]
+test/test_ros_layer.py::test_costmap_msg_marks_inflated_zone_and_unknown PASSED [ 71%]
+test/test_ros_layer.py::test_visualisation_messages_keep_odometry_frame PASSED [ 72%]
+test/test_ros_layer.py::test_requesting_path_waits_then_follows PASSED   [ 73%]
+test/test_ros_layer.py::test_requesting_path_times_out_to_emergency PASSED [ 75%]
+test/test_ros_layer.py::test_following_path_moves_towards_target_with_speed_limit PASSED [ 76%]
+test/test_ros_layer.py::test_blocked_path_stops_and_waits_for_new_path PASSED [ 77%]
+test/test_ros_layer.py::test_waiting_for_path_times_out_to_emergency PASSED [ 78%]
+test/test_ros_layer.py::test_lidar_stop_requests_replan PASSED           [ 79%]
+test/test_ros_layer.py::test_reaching_waypoint_holds_then_selects_next_or_lands PASSED [ 80%]
+test/test_ros_layer.py::test_leg_timeout_triggers_emergency PASSED       [ 81%]
+test/test_ros_layer.py::test_climbing_hovers_before_mission PASSED       [ 82%]
+test/test_route_planner.py::test_plan_goes_around_wall_with_margin PASSED [ 83%]
+test/test_route_planner.py::test_bigger_margin_gives_longer_or_equal_path PASSED [ 84%]
+test/test_route_planner.py::test_margin_can_close_a_passage PASSED       [ 85%]
+test/test_route_planner.py::test_smoothing_modes_change_turns PASSED     [ 86%]
+test/test_route_planner.py::test_goal_and_start_failures PASSED          [ 88%]
+test/test_route_planner.py::test_start_inside_inflated_zone_escapes PASSED [ 89%]
+test/test_route_planner.py::test_start_fully_enclosed_fails PASSED       [ 90%]
+test/test_route_planner.py::test_is_blocked_detects_new_obstacle PASSED  [ 91%]
+test/test_route_planner.py::test_path_clearance PASSED                   [ 92%]
+test/test_route_planner.py::test_escaped_path_keeps_margin_after_exit_segment PASSED [ 93%]
+test/test_route_planner.py::test_exit_through_wall_is_refused PASSED     [ 94%]
+test/test_route_planner.py::test_is_blocked_tolerates_only_short_exit_from_zone PASSED [ 95%]
+test/test_run_logger.py::test_run_logger_writes_all_files PASSED         [ 96%]
+test/test_trajectory_and_experiments.py::test_track_recorder_thins_and_limits_points PASSED [ 97%]
+test/test_trajectory_and_experiments.py::test_experiment_row_averages_replanning_time PASSED [ 98%]
+test/test_trajectory_and_experiments.py::test_append_experiment_writes_header_once PASSED [100%]
+
+------ generated xml file: /workspace/coursework/results/tests/junit.xml -------
+
+---------- coverage: platform linux, python 3.10.12-final-0 ----------
+Name                                                Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------------------------
+fpv_coursework/core/config_loader.py                   79      0     36      0   100%
+fpv_coursework/core/geometry.py                        51      0     12      0   100%
+fpv_coursework/core/grid_map.py                       145      1     52      1    99%   261
+fpv_coursework/core/lidar.py                           35      0     14      0   100%
+fpv_coursework/core/metrics.py                         55      0     28      0   100%
+fpv_coursework/core/mission_manager.py                 64      0     12      0   100%
+fpv_coursework/core/path_follower.py                  107      2     30      2    97%   91-92, 144->147
+fpv_coursework/core/path_processing.py                 80      0     42      0   100%
+fpv_coursework/core/planning/__init__.py                3      0      0      0   100%
+fpv_coursework/core/planning/factory.py                18      0      4      0   100%
+fpv_coursework/core/planning/graph_search.py          105      0     40      2    99%   32->exit, 34->exit
+fpv_coursework/core/planning/heuristics.py             21      0      0      0   100%
+fpv_coursework/core/planning/neighborhood.py           14      0      4      0   100%
+fpv_coursework/core/route_planner.py                  113      2     38      2    97%   125, 148
+fpv_coursework/core/safety_monitor.py                  56      0     20      0   100%
+fpv_coursework/core/trajectory.py                      24      0     10      0   100%
+fpv_coursework/core/transform2d.py                     18      0      2      0   100%
+fpv_coursework/ros/conversions.py                      82      0      6      0   100%
+fpv_coursework/ros/mission/flight_state.py             19      0      0      0   100%
+fpv_coursework/ros/mission/handlers/__init__.py         8      0      0      0   100%
+fpv_coursework/ros/mission/handlers/base.py             9      1      2      1    82%   8
+fpv_coursework/ros/mission/handlers/landing.py         30     19     10      1    30%   11, 18-20, 23-32, 37-41
+fpv_coursework/ros/mission/handlers/navigation.py      64      2     24      2    95%   13, 39
+fpv_coursework/ros/mission/handlers/startup.py         84     63     22      1    21%   14, 22-23, 26-35, 42-43, 46-53, 56-66, 71-72, 75-84, 89-95, 98-107
+fpv_coursework/ros/mission/handlers/takeoff.py         48     23     14      3    52%   13, 18-26, 29-38, 52-53, 55
+fpv_coursework/ros/mission/mission_node.py            364    364     90      0     0%   13-544
+fpv_coursework/ros/obstacle_spawner_node.py           106     74     38      1    23%   73-89, 94-115, 119-136, 139-141, 144-154, 159-174, 178
+fpv_coursework/ros/planner_node.py                    226    226     56      0     0%   15-371
+fpv_coursework/ros/topics.py                           19      0      0      0   100%
+fpv_coursework/run_logger.py                           71      0     28      1    99%   80->82
+-----------------------------------------------------------------------------------------------
+TOTAL                                                2118    777    634     17    63%
+
+4 empty files skipped.
+
+============================== 92 passed in 7.43s ==============================

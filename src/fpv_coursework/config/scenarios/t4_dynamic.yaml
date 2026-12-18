@@ -1,0 +1,23 @@
+name: t4_dynamic
+description: >-
+  T4. Two obstacles on the trajectory of the drone. The static one stands on
+  the P1 -> P2 segment before take-off. The dynamic one is created in flight on
+  the planned path start -> P1, when the drone has flown 1.0 m towards
+  waypoint 1. Neither is placed on the drone or on a waypoint, and both leave
+  a free passage on their south side.
+obstacles:
+  - name: static_box
+    x: 2.6           # middle of the straight line P1(3.8; 2.0) -> P2(1.4; 2.7)
+    y: 2.35
+    size: [0.4, 0.4, 3.0]
+    trigger:
+      type: before_takeoff
+  - name: dynamic_box
+    x: 5.82          # on the path start(8.4; 1.6) -> P1(3.8; 2.0), which bends
+    # around the end of the maze wall x = 5, y = 2 ... 7
+    y: 1.40
+    size: [0.4, 0.4, 3.0]
+    trigger:
+      type: progress
+      waypoint: 1
+      min_travel: 1.0

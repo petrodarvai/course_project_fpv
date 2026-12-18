@@ -1,0 +1,51 @@
+t,source,kind,message
+0.000,mission,config,"MissionParams(routes_file='', route='R07', takeoff_altitude=2.0, hover_before_mission=3.0, max_speed=0.6, min_speed=0.1, approach_gain=0.8, lookahead=0.5, turn_angle_deg=30.0, turn_speed=0.25, turn_gain=0.6, waypoint_tolerance=0.2, waypoint_hold=1.0, altitude_gain=0.8, max_vertical_speed=0.4, control_rate=10.0, odometry_timeout=1.0, scan_timeout=1.0, map_timeout=60.0, prearm_timeout=180.0, takeoff_timeout=60.0, leg_timeout=150.0, mission_timeout=900.0, replan_timeout=20.0, stop_distance=0.5, critical_distance=0.3, sector_half_width_deg=30.0, safety_margin=0.8, results_dir='results/runs', run_id='t2_run2', scenario='t2_no_obstacle')"
+8.100,mission,mission,"start (8.400, 1.600), targets: P1(3.80, 2.00), P2(1.40, 2.70), P3(0.20, 1.40), P4(2.00, 0.20), P5(3.80, 1.10)"
+8.100,mission,state,WAITING_FOR_SYSTEM -> PREARM_CHECK: all inputs available
+8.102,mission,prearm,not armable yet: Vehicle is Not Armable
+11.201,mission,prearm,not armable yet: Vehicle is Not Armable
+14.300,mission,state,PREARM_CHECK -> SETTING_GUIDED: pre-arm check passed
+14.400,mission,command,mode switch to 4
+14.401,mission,state,SETTING_GUIDED -> ARMING: GUIDED mode enabled
+14.505,mission,state,ARMING -> TAKING_OFF: motors armed
+14.600,mission,command,takeoff to 2.0 m
+14.601,mission,state,TAKING_OFF -> CLIMBING: takeoff accepted
+19.900,mission,climb,"altitude 1.81 m reached, hovering"
+22.900,mission,state,"CLIMBING -> REQUESTING_PATH: hover finished, mission starts"
+22.900,mission,goal,"waypoint 1: (3.80, 2.00)"
+22.900,mission,plan,"plan 1 for waypoint 1: 4.886 m, trigger new_goal"
+23.000,mission,state,REQUESTING_PATH -> FOLLOWING_PATH: path for waypoint 1
+25.000,mission,path_blocked,"planner reports blocked path at [7.589, 1.504]"
+25.000,mission,plan,"plan 2 for waypoint 1: 4.241 m, trigger blocked"
+25.100,mission,state,FOLLOWING_PATH -> WAITING_FOR_PATH: path blocked by a new obstacle
+25.200,mission,state,"WAITING_FOR_PATH -> FOLLOWING_PATH: new path received, mission continues"
+32.500,mission,state,FOLLOWING_PATH -> WAYPOINT_HOLD: waypoint 1 reached
+33.500,mission,waypoint,"P1 target (3.80, 2.00) actual (3.802, 1.927) error 0.073 m"
+33.500,mission,state,WAYPOINT_HOLD -> REQUESTING_PATH: next waypoint 2
+33.500,mission,goal,"waypoint 2: (1.40, 2.70)"
+33.532,mission,plan,"plan 3 for waypoint 2: 2.524 m, trigger new_goal"
+33.600,mission,state,REQUESTING_PATH -> FOLLOWING_PATH: path for waypoint 2
+38.300,mission,state,FOLLOWING_PATH -> WAYPOINT_HOLD: waypoint 2 reached
+39.300,mission,waypoint,"P2 target (1.40, 2.70) actual (1.456, 2.682) error 0.059 m"
+39.300,mission,state,WAYPOINT_HOLD -> REQUESTING_PATH: next waypoint 3
+39.300,mission,goal,"waypoint 3: (0.20, 1.40)"
+39.314,mission,plan,"plan 4 for waypoint 3: 1.795 m, trigger new_goal"
+39.400,mission,state,REQUESTING_PATH -> FOLLOWING_PATH: path for waypoint 3
+42.900,mission,state,FOLLOWING_PATH -> WAYPOINT_HOLD: waypoint 3 reached
+43.900,mission,waypoint,"P3 target (0.20, 1.40) actual (0.268, 1.460) error 0.091 m"
+43.900,mission,state,WAYPOINT_HOLD -> REQUESTING_PATH: next waypoint 4
+43.900,mission,goal,"waypoint 4: (2.00, 0.20)"
+43.925,mission,plan,"plan 5 for waypoint 4: 2.141 m, trigger new_goal"
+44.000,mission,state,REQUESTING_PATH -> FOLLOWING_PATH: path for waypoint 4
+48.200,mission,state,FOLLOWING_PATH -> WAYPOINT_HOLD: waypoint 4 reached
+49.200,mission,waypoint,"P4 target (2.00, 0.20) actual (1.960, 0.236) error 0.054 m"
+49.200,mission,state,WAYPOINT_HOLD -> REQUESTING_PATH: next waypoint 5
+49.200,mission,goal,"waypoint 5: (3.80, 1.10)"
+49.206,mission,plan,"plan 6 for waypoint 5: 2.033 m, trigger new_goal"
+49.300,mission,state,REQUESTING_PATH -> FOLLOWING_PATH: path for waypoint 5
+53.200,mission,state,FOLLOWING_PATH -> WAYPOINT_HOLD: waypoint 5 reached
+54.200,mission,waypoint,"P5 target (3.80, 1.10) actual (3.732, 1.070) error 0.074 m"
+54.200,mission,state,WAYPOINT_HOLD -> LANDING: last waypoint reached
+54.300,mission,command,mode switch to 9
+54.301,mission,state,LANDING -> WAITING_FOR_LANDING: LAND mode enabled
+60.300,mission,state,"WAITING_FOR_LANDING -> FINISHED: landed, result completed"

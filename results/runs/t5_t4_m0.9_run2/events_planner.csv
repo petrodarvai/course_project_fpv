@@ -1,0 +1,51 @@
+t,source,kind,message
+0.000,planner,config,"Dijkstra (neighbours=8, heuristic=zero, w=0.0) margin=0.9 smoothing=until_converged"
+23.000,planner,goal,"{""goal_id"": 1, ""leg"": 0, ""x"": 3.8000000003046086, ""y"": 2.0}"
+23.000,planner,plan,id=1 leg=1 trigger=new_goal length=4.979 expanded=10732
+26.250,planner,blocked,"at (6.94, 1.38)"
+26.250,planner,plan,id=2 leg=1 trigger=blocked length=4.703 expanded=7172
+27.000,planner,blocked,"at (6.62, 1.31)"
+27.000,planner,plan_failed,trigger=blocked reason=goal_blocked
+28.000,planner,plan,id=3 leg=1 trigger=retry length=4.512 expanded=8183
+37.717,planner,goal,"{""goal_id"": 2, ""leg"": 1, ""x"": 1.4000000003046082, ""y"": 2.7}"
+37.717,planner,plan,id=4 leg=2 trigger=new_goal length=3.736 expanded=4700
+40.250,planner,blocked,"at (3.00, 1.28)"
+40.250,planner,plan,id=5 leg=2 trigger=blocked length=3.075 expanded=3338
+41.250,planner,blocked,"at (2.67, 1.19)"
+41.250,planner,plan_failed,trigger=blocked reason=goal_blocked
+42.250,planner,plan,id=6 leg=2 trigger=retry length=2.626 expanded=3261
+44.000,planner,blocked,"at (2.24, 1.04)"
+44.000,planner,plan_failed,trigger=blocked reason=goal_blocked
+45.000,planner,plan_failed,trigger=retry reason=goal_blocked
+46.000,planner,plan_failed,trigger=retry reason=goal_blocked
+47.000,planner,plan_failed,trigger=retry reason=goal_blocked
+48.000,planner,plan_failed,trigger=retry reason=goal_blocked
+49.000,planner,plan_failed,trigger=retry reason=goal_blocked
+50.000,planner,plan_failed,trigger=retry reason=goal_blocked
+51.000,planner,plan_failed,trigger=retry reason=goal_blocked
+52.000,planner,plan_failed,trigger=retry reason=goal_blocked
+53.000,planner,plan_failed,trigger=retry reason=goal_blocked
+54.000,planner,plan_failed,trigger=retry reason=goal_blocked
+55.000,planner,plan_failed,trigger=retry reason=goal_blocked
+56.000,planner,plan_failed,trigger=retry reason=goal_blocked
+57.000,planner,plan_failed,trigger=retry reason=goal_blocked
+58.000,planner,plan_failed,trigger=retry reason=goal_blocked
+59.000,planner,plan_failed,trigger=retry reason=goal_blocked
+60.000,planner,plan_failed,trigger=retry reason=goal_blocked
+61.000,planner,plan_failed,trigger=retry reason=goal_blocked
+62.000,planner,plan_failed,trigger=retry reason=goal_blocked
+63.000,planner,plan_failed,trigger=retry reason=goal_blocked
+64.000,planner,plan_failed,trigger=retry reason=goal_blocked
+65.000,planner,plan_failed,trigger=retry reason=goal_blocked
+66.000,planner,plan_failed,trigger=retry reason=goal_blocked
+67.000,planner,plan_failed,trigger=retry reason=goal_blocked
+68.000,planner,plan_failed,trigger=retry reason=goal_blocked
+69.000,planner,plan_failed,trigger=retry reason=goal_blocked
+70.000,planner,plan_failed,trigger=retry reason=goal_blocked
+71.000,planner,plan_failed,trigger=retry reason=goal_blocked
+72.000,planner,plan_failed,trigger=retry reason=goal_blocked
+73.000,planner,plan_failed,trigger=retry reason=goal_blocked
+74.000,planner,plan_failed,trigger=retry reason=goal_blocked
+75.000,planner,plan_failed,trigger=retry reason=goal_blocked
+76.000,planner,plan_failed,trigger=retry reason=goal_blocked
+77.000,planner,plan_failed,trigger=retry reason=goal_blocked

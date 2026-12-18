@@ -1,0 +1,5 @@
+code,algorithm,tasks,expanded_cells,raw_length_m,length_m,time_ms_mean
+A,A*,15,23242,53.26,41.71,20.0
+B,A*,15,20254,43.7,41.85,21.6
+C,Weighted A*,15,9350,44.68,41.91,18.3
+D,Dijkstra,15,72654,43.72,41.83,32.1

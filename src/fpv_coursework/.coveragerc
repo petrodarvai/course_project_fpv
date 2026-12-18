@@ -1,0 +1,10 @@
+# Coverage of the own code that is tested by unit tests. The ROS 2 wrappers
+# (fpv_coursework/ros) need a running simulator and are checked by the
+# integration scenarios T1-T5 instead; they are reported separately.
+[run]
+source = fpv_coursework
+branch = true
+
+[report]
+show_missing = true
+skip_empty = true

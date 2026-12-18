@@ -1,0 +1,41 @@
+t,source,kind,message
+0.000,planner,config,"Dijkstra (neighbours=8, heuristic=zero, w=0.0) margin=0.9 smoothing=until_converged"
+22.500,planner,goal,"{""goal_id"": 1, ""leg"": 0, ""x"": 3.8000000003046086, ""y"": 2.0}"
+22.500,planner,plan,id=1 leg=1 trigger=new_goal length=4.979 expanded=10732
+23.500,planner,blocked,"at (8.26, 1.57)"
+23.500,planner,plan,id=2 leg=1 trigger=blocked length=5.045 expanded=9525
+24.500,planner,blocked,"at (7.76, 1.49)"
+24.500,planner,plan_failed,trigger=blocked reason=goal_blocked
+25.500,planner,plan_failed,trigger=retry reason=goal_blocked
+26.500,planner,plan_failed,trigger=retry reason=goal_blocked
+27.500,planner,plan_failed,trigger=retry reason=goal_blocked
+28.500,planner,plan_failed,trigger=retry reason=goal_blocked
+29.500,planner,plan_failed,trigger=retry reason=goal_blocked
+30.500,planner,plan_failed,trigger=retry reason=goal_blocked
+31.500,planner,plan_failed,trigger=retry reason=goal_blocked
+32.500,planner,plan_failed,trigger=retry reason=goal_blocked
+33.500,planner,plan_failed,trigger=retry reason=goal_blocked
+34.500,planner,plan_failed,trigger=retry reason=goal_blocked
+35.500,planner,plan_failed,trigger=retry reason=goal_blocked
+36.500,planner,plan_failed,trigger=retry reason=goal_blocked
+37.500,planner,plan_failed,trigger=retry reason=goal_blocked
+38.500,planner,plan_failed,trigger=retry reason=goal_blocked
+39.500,planner,plan_failed,trigger=retry reason=goal_blocked
+40.500,planner,plan_failed,trigger=retry reason=goal_blocked
+41.500,planner,plan_failed,trigger=retry reason=goal_blocked
+42.500,planner,plan_failed,trigger=retry reason=goal_blocked
+43.500,planner,plan_failed,trigger=retry reason=goal_blocked
+44.500,planner,plan_failed,trigger=retry reason=goal_blocked
+45.500,planner,plan_failed,trigger=retry reason=goal_blocked
+46.500,planner,plan_failed,trigger=retry reason=goal_blocked
+47.500,planner,plan_failed,trigger=retry reason=goal_blocked
+48.500,planner,plan_failed,trigger=retry reason=goal_blocked
+49.500,planner,plan_failed,trigger=retry reason=goal_blocked
+50.500,planner,plan_failed,trigger=retry reason=goal_blocked
+51.500,planner,plan_failed,trigger=retry reason=goal_blocked
+52.500,planner,plan_failed,trigger=retry reason=goal_blocked
+53.500,planner,plan_failed,trigger=retry reason=goal_blocked
+54.500,planner,plan_failed,trigger=retry reason=goal_blocked
+55.500,planner,plan_failed,trigger=retry reason=goal_blocked
+56.500,planner,plan_failed,trigger=retry reason=goal_blocked
+57.500,planner,plan_failed,trigger=retry reason=goal_blocked

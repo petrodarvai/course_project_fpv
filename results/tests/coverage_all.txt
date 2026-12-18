@@ -1,0 +1,36 @@
+Name                                                Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------------------------
+fpv_coursework/core/config_loader.py                   79      0     36      0   100%
+fpv_coursework/core/geometry.py                        51      0     12      0   100%
+fpv_coursework/core/grid_map.py                       145      1     52      1    99%   261
+fpv_coursework/core/lidar.py                           35      0     14      0   100%
+fpv_coursework/core/metrics.py                         55      0     28      0   100%
+fpv_coursework/core/mission_manager.py                 64      0     12      0   100%
+fpv_coursework/core/path_follower.py                  107      2     30      2    97%   91-92, 144->147
+fpv_coursework/core/path_processing.py                 80      0     42      0   100%
+fpv_coursework/core/planning/__init__.py                3      0      0      0   100%
+fpv_coursework/core/planning/factory.py                18      0      4      0   100%
+fpv_coursework/core/planning/graph_search.py          105      0     40      2    99%   32->exit, 34->exit
+fpv_coursework/core/planning/heuristics.py             21      0      0      0   100%
+fpv_coursework/core/planning/neighborhood.py           14      0      4      0   100%
+fpv_coursework/core/route_planner.py                  113      2     38      2    97%   125, 148
+fpv_coursework/core/safety_monitor.py                  56      0     20      0   100%
+fpv_coursework/core/trajectory.py                      24      0     10      0   100%
+fpv_coursework/core/transform2d.py                     18      0      2      0   100%
+fpv_coursework/ros/conversions.py                      82      0      6      0   100%
+fpv_coursework/ros/mission/flight_state.py             19      0      0      0   100%
+fpv_coursework/ros/mission/handlers/__init__.py         8      0      0      0   100%
+fpv_coursework/ros/mission/handlers/base.py             9      1      2      1    82%   8
+fpv_coursework/ros/mission/handlers/landing.py         30     19     10      1    30%   11, 18-20, 23-32, 37-41
+fpv_coursework/ros/mission/handlers/navigation.py      64      2     24      2    95%   13, 39
+fpv_coursework/ros/mission/handlers/startup.py         84     63     22      1    21%   14, 22-23, 26-35, 42-43, 46-53, 56-66, 71-72, 75-84, 89-95, 98-107
+fpv_coursework/ros/mission/handlers/takeoff.py         48     23     14      3    52%   13, 18-26, 29-38, 52-53, 55
+fpv_coursework/ros/mission/mission_node.py            364    364     90      0     0%   13-544
+fpv_coursework/ros/obstacle_spawner_node.py           106     74     38      1    23%   73-89, 94-115, 119-136, 139-141, 144-154, 159-174, 178
+fpv_coursework/ros/planner_node.py                    226    226     56      0     0%   15-371
+fpv_coursework/ros/topics.py                           19      0      0      0   100%
+fpv_coursework/run_logger.py                           71      0     28      1    99%   80->82
+-----------------------------------------------------------------------------------------------
+TOTAL                                                2118    777    634     17    63%
+
+4 empty files skipped.

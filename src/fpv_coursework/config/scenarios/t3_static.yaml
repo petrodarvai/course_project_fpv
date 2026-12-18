@@ -1,0 +1,9 @@
+name: t3_static
+description: "T3. Static obstacle created before take-off on the P1 -> P2 segment."
+obstacles:
+  - name: static_box
+    x: 2.6           # middle of the straight line P1(3.8; 2.0) -> P2(1.4; 2.7)
+    y: 2.35
+    size: [0.4, 0.4, 3.0]
+    trigger:
+      type: before_takeoff

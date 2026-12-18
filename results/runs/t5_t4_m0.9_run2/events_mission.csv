@@ -1,0 +1,85 @@
+t,source,kind,message
+0.000,mission,config,"MissionParams(routes_file='', route='R07', takeoff_altitude=2.0, hover_before_mission=3.0, max_speed=0.6, min_speed=0.1, approach_gain=0.8, lookahead=0.5, turn_angle_deg=30.0, turn_speed=0.25, turn_gain=0.6, waypoint_tolerance=0.2, waypoint_hold=1.0, altitude_gain=0.8, max_vertical_speed=0.4, control_rate=10.0, odometry_timeout=1.0, scan_timeout=1.0, map_timeout=60.0, prearm_timeout=180.0, takeoff_timeout=60.0, leg_timeout=150.0, mission_timeout=900.0, replan_timeout=20.0, stop_distance=0.5, critical_distance=0.3, sector_half_width_deg=30.0, safety_margin=0.9, results_dir='results/runs', run_id='t5_t4_m0.9_run2', scenario='t4_dynamic')"
+8.044,mission,obstacle,"static_box spawned at (2.6, 2.35)"
+8.044,mission,waiting,missing: ardupilot_status
+8.100,mission,mission,"start (8.400, 1.600), targets: P1(3.80, 2.00), P2(1.40, 2.70), P3(0.20, 1.40), P4(2.00, 0.20), P5(3.80, 1.10)"
+8.100,mission,state,WAITING_FOR_SYSTEM -> PREARM_CHECK: all inputs available
+8.201,mission,prearm,not armable yet: Vehicle is Not Armable
+11.301,mission,prearm,not armable yet: Vehicle is Not Armable
+14.401,mission,state,PREARM_CHECK -> SETTING_GUIDED: pre-arm check passed
+14.500,mission,command,mode switch to 4
+14.501,mission,state,SETTING_GUIDED -> ARMING: GUIDED mode enabled
+14.609,mission,state,ARMING -> TAKING_OFF: motors armed
+14.700,mission,command,takeoff to 2.0 m
+14.701,mission,state,TAKING_OFF -> CLIMBING: takeoff accepted
+20.000,mission,climb,"altitude 1.81 m reached, hovering"
+23.000,mission,state,"CLIMBING -> REQUESTING_PATH: hover finished, mission starts"
+23.000,mission,goal,"waypoint 1: (3.80, 2.00)"
+23.006,mission,plan,"plan 1 for waypoint 1: 4.979 m, trigger new_goal"
+23.100,mission,state,REQUESTING_PATH -> FOLLOWING_PATH: path for waypoint 1
+25.979,mission,obstacle,"dynamic_box spawned at (5.82, 1.4)"
+26.256,mission,path_blocked,"planner reports blocked path at [6.94, 1.383]"
+26.300,mission,state,FOLLOWING_PATH -> WAITING_FOR_PATH: path blocked by a new obstacle
+26.300,mission,plan,"plan 2 for waypoint 1: 4.703 m, trigger blocked"
+26.400,mission,state,"WAITING_FOR_PATH -> FOLLOWING_PATH: new path received, mission continues"
+27.000,mission,path_blocked,"planner reports blocked path at [6.624, 1.306]"
+27.000,mission,plan_failed,waypoint 1: goal_blocked
+27.100,mission,state,FOLLOWING_PATH -> WAITING_FOR_PATH: path blocked by a new obstacle
+28.000,mission,plan,"plan 3 for waypoint 1: 4.512 m, trigger retry"
+28.100,mission,state,"WAITING_FOR_PATH -> FOLLOWING_PATH: new path received, mission continues"
+36.700,mission,state,FOLLOWING_PATH -> WAYPOINT_HOLD: waypoint 1 reached
+37.700,mission,waypoint,"P1 target (3.80, 2.00) actual (3.824, 1.946) error 0.059 m"
+37.700,mission,state,WAYPOINT_HOLD -> REQUESTING_PATH: next waypoint 2
+37.700,mission,goal,"waypoint 2: (1.40, 2.70)"
+37.747,mission,plan,"plan 4 for waypoint 2: 3.736 m, trigger new_goal"
+37.800,mission,state,REQUESTING_PATH -> FOLLOWING_PATH: path for waypoint 2
+40.261,mission,path_blocked,"planner reports blocked path at [3.0, 1.276]"
+40.300,mission,state,FOLLOWING_PATH -> WAITING_FOR_PATH: path blocked by a new obstacle
+40.300,mission,plan,"plan 5 for waypoint 2: 3.075 m, trigger blocked"
+40.400,mission,state,"WAITING_FOR_PATH -> FOLLOWING_PATH: new path received, mission continues"
+41.253,mission,path_blocked,"planner reports blocked path at [2.67, 1.192]"
+41.300,mission,state,FOLLOWING_PATH -> WAITING_FOR_PATH: path blocked by a new obstacle
+41.300,mission,plan_failed,waypoint 2: goal_blocked
+42.283,mission,plan,"plan 6 for waypoint 2: 2.626 m, trigger retry"
+42.300,mission,state,"WAITING_FOR_PATH -> FOLLOWING_PATH: new path received, mission continues"
+44.000,mission,path_blocked,"planner reports blocked path at [2.241, 1.04]"
+44.000,mission,plan_failed,waypoint 2: goal_blocked
+44.100,mission,state,FOLLOWING_PATH -> WAITING_FOR_PATH: path blocked by a new obstacle
+45.000,mission,plan_failed,waypoint 2: goal_blocked
+46.000,mission,plan_failed,waypoint 2: goal_blocked
+47.000,mission,plan_failed,waypoint 2: goal_blocked
+48.000,mission,plan_failed,waypoint 2: goal_blocked
+49.000,mission,plan_failed,waypoint 2: goal_blocked
+50.000,mission,plan_failed,waypoint 2: goal_blocked
+51.000,mission,plan_failed,waypoint 2: goal_blocked
+52.000,mission,plan_failed,waypoint 2: goal_blocked
+53.000,mission,plan_failed,waypoint 2: goal_blocked
+54.000,mission,plan_failed,waypoint 2: goal_blocked
+55.000,mission,plan_failed,waypoint 2: goal_blocked
+56.000,mission,plan_failed,waypoint 2: goal_blocked
+57.000,mission,plan_failed,waypoint 2: goal_blocked
+58.000,mission,plan_failed,waypoint 2: goal_blocked
+59.000,mission,plan_failed,waypoint 2: goal_blocked
+60.000,mission,plan_failed,waypoint 2: goal_blocked
+61.000,mission,plan_failed,waypoint 2: goal_blocked
+62.000,mission,plan_failed,waypoint 2: goal_blocked
+63.000,mission,plan_failed,waypoint 2: goal_blocked
+64.000,mission,plan_failed,waypoint 2: goal_blocked
+64.200,mission,emergency,no_path_after_blocking
+64.200,mission,state,WAITING_FOR_PATH -> EMERGENCY_LANDING: no_path_after_blocking
+64.300,mission,command,mode switch to 9
+64.301,mission,state,EMERGENCY_LANDING -> WAITING_FOR_LANDING: LAND mode enabled
+65.000,mission,plan_failed,waypoint 2: goal_blocked
+66.000,mission,plan_failed,waypoint 2: goal_blocked
+67.000,mission,plan_failed,waypoint 2: goal_blocked
+68.000,mission,plan_failed,waypoint 2: goal_blocked
+69.000,mission,plan_failed,waypoint 2: goal_blocked
+70.000,mission,plan_failed,waypoint 2: goal_blocked
+71.000,mission,plan_failed,waypoint 2: goal_blocked
+72.000,mission,plan_failed,waypoint 2: goal_blocked
+73.000,mission,plan_failed,waypoint 2: goal_blocked
+74.000,mission,plan_failed,waypoint 2: goal_blocked
+75.000,mission,plan_failed,waypoint 2: goal_blocked
+76.000,mission,plan_failed,waypoint 2: goal_blocked
+77.000,mission,plan_failed,waypoint 2: goal_blocked
+77.300,mission,state,"WAITING_FOR_LANDING -> FINISHED: landed, result no_path_after_blocking"
